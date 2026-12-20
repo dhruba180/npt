@@ -178,6 +178,10 @@ mibs +SNMPv2-MIB:SNMPv2-SMI:SNMPv2-TC
 ```bash
 snmptranslate -On SNMPv2-MIB::sysUpTime.0
 ```
+
+```cmd
+hostname
+```
 ##   brute force attack
 ```bash
 BRUTE FORCE ATTACk
@@ -198,8 +202,4 @@ set STOP_NO_SUCCESS true
 run
 ```
 
-## 3.7 Verify the Windows Hostname
 
-```cmd
-hostname
-```

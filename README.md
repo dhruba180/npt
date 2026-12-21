@@ -183,6 +183,12 @@ snmptranslate -On SNMPv2-MIB::sysUpTime.0
 ```
 
 ```cmd
+msfconsole
+search snmp_set
+use 0
+show options
+set oid  <?(google serch oid hostname snmp>
+run
 hostname
 ```
 ##   brute force attack

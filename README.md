@@ -81,6 +81,7 @@ mkdir -p /tmp/webmap
 ## 2.4 Run the WebMap Container
 
 ```bash
+sudo docker pull reborntc/webmap
 sudo docker run -d \
     --name webmap \
     -h webmap \

@@ -123,10 +123,12 @@ http://localhost:8000
 7. Select SNMP Service.
 8. Open Properties → Security.
 9. Add a unique community name.
-10. Set Community Rights to READ ONLY.
-11. Select Accept SNMP Packets from These Hosts.
-12. Add the authorized management host.
-13. Restart the SNMP Service.
+    comunity name public
+   comunity string read write
+11. Set Community Rights to READ write
+12. Select Accept SNMP Packets from any hosts
+13. Add the authorized management host.
+14. Restart the SNMP Service.
 
 ## 3.2 SNMP Port Verification on Kali Linux
 

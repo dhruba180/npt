@@ -275,5 +275,22 @@ password123
 creat - http-test bind 0.0.0.0
 stagers -... download 
 ```
+```bash
+##  netbios samba nfs 
+sudo spt install enum4linux sambaclient nfscommon
+nmap -p 137 138 134 victim ip
+namp -sU -p 137 --script=nfs_stat ip
+enum4linux_ng -A ip
+#samba
+nmap -p 139 445 ip
+nmap -p 445 --script=samba-os-discovery ip 
+sambaclient -L ip -N
+enum4linux -U ip
+##  nfs 
+nmap -p 111 2049 ip -sV
+showmount -e ip
+--script=nfs_show-mount
+
+```
 
 
